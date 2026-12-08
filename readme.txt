@@ -2,7 +2,7 @@
 Contributors: linchpin_agency, aware, desrosj
 Tags: wpautop, formatting, post content, excerpt, editor, custom post types, filters, add_filter
 Requires at least: 3.0
-Tested up to: 5.3
+Tested up to: 7.2
 Stable tag: 1.3.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
